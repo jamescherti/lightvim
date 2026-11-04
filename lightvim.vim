@@ -242,7 +242,7 @@ set nosmarttab
 
 set backspace=indent,eol,start
 
-set conceallevel=2
+set conceallevel=0
 
 " Builtin plugins
 runtime macros/matchit.vim
@@ -595,7 +595,6 @@ if has('autocmd')
       \   endif |
       \ endif
 
-    autocmd FileType dockerfile setlocal conceallevel=0
     autocmd FileType text setlocal autoindent
 
     autocmd FileType sh setlocal indentkeys-=)
