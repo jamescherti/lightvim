@@ -248,4 +248,4 @@ Distributed under terms of the MIT license.
 ## Links
 
 - [lightvim @GitHub](https://github.com/jamescherti/lightvim)
-- [Announcement: Lightvim – The Efficient Vim/Neovim Configuration](https://www.jamescherti.com/minimal-vim-neovim-config/)
+- [Announcement: Lightvim - The Efficient Vim/Neovim Configuration](https://www.jamescherti.com/minimal-vim-neovim-config/)
